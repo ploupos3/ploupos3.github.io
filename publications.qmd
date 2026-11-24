@@ -63,12 +63,12 @@ Develops a GNN-based framework for estimating causal effects in observational ne
 
 ### [The Shadow Value of Attention: Recommendation Ranking with Inventory Dynamics](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6928198)
 
-**Pantelis Loupos and Can Ürgün.** Under review at *Management Science*.  
+**Pantelis Loupos and Can Ürgün.**
 
 Develops a multi-armed bandit framework for inventory-aware recommendation ranking, where exposure is allocated based on both demand potential and the shadow value of scarce inventory.
 
 ### Beyond Adoption: Active Participation and Recovery in Digital Market Diffusion
 
-**Pantelis Loupos and Sriram Venkatesh.** Working paper.  
+**Pantelis Loupos and Sriram Venkatesh.**
 
 Develops a diffusion model for engagement-driven digital markets, showing how the interaction between cumulative adoption and active participation determines whether ecosystems scale, stall, or recover.
